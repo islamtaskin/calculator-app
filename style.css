@@ -1,0 +1,89 @@
+:root {
+    --bg-color: #000000;
+    --text-color: #ffffff;
+    --btn-gray-bg: #505050;
+    --btn-gray-text: #ffffff;
+    --btn-orange-bg: #ff9f0a;
+    --btn-default-bg: #333333;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.calculator {
+    width: 320px;
+    padding: 20px;
+}
+
+.display {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: space-around;
+    padding: 20px;
+    word-wrap: break-word;
+    word-break: break-all;
+    min-height: 150px;
+}
+
+.previous-operand {
+    color: #a5a5a5;
+    font-size: 1.5rem;
+}
+
+.current-operand {
+    color: var(--text-color);
+    font-size: 4rem;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.btn {
+    border: none;
+    background-color: var(--btn-default-bg);
+    color: var(--text-color);
+    font-size: 2rem;
+    cursor: pointer;
+    border-radius: 50%;
+    width: 65px;
+    height: 65px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.2s;
+}
+
+.btn:hover {
+    filter: brightness(1.2);
+}
+
+.btn.orange {
+    background-color: var(--btn-orange-bg);
+}
+
+.btn.gray {
+    background-color: var(--btn-gray-bg);
+    color: var(--btn-gray-text);
+}
+
+/* Backspace icon style */
+.btn.backspace {
+    font-size: 1.5rem;
+}
+
+/* +/- special button adjust */
+.btn.special {
+    font-size: 1.8rem;
+}
